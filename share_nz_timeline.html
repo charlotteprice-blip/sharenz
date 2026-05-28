@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share NZ — Implementation Timeline</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Fira Sans', sans-serif;
+  background: #FFFBF4;
+  padding: 40px;
+  color: #37221F;
+}
+
+.wrap { max-width: 1100px; margin: 0 auto; }
+
+h1 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #37221F;
+  opacity: 0.35;
+  margin-bottom: 32px;
+}
+
+/* ── Track ── */
+.track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+/* Horizontal connector line behind circles */
+.track::before {
+  content: '';
+  position: absolute;
+  top: 22px;
+  left: calc(12.5% );
+  right: calc(12.5%);
+  height: 2px;
+  background: rgba(30, 58, 95, 0.15);
+  z-index: 0;
+}
+
+/* ── Stage column ── */
+.stage { display: flex; flex-direction: column; align-items: center; }
+
+.stage-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.stage-week {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1E3A5F;
+  margin-bottom: 10px;
+}
+
+.stage-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #37221F;
+  border: 2px solid #1E3A5F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #B6CDF9;
+  margin-bottom: 12px;
+}
+
+.stage-circle.dashed {
+  border-style: dashed;
+  opacity: 0.6;
+}
+
+.stage-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #37221F;
+  text-align: center;
+  margin-bottom: 3px;
+}
+
+.stage-sub {
+  font-size: 12px;
+  color: rgba(55,34,31,0.4);
+  text-align: center;
+}
+
+/* ── Cards ── */
+.card {
+  background: #fff;
+  border: 1px solid #1E3A5F;
+  border-top: 3px solid #1E3A5F;
+  border-radius: 0 0 6px 6px;
+  width: calc(100% - 24px);
+  overflow: hidden;
+}
+
+.card.dashed {
+  border-style: dashed;
+  border-top-style: solid;
+  border-color: rgba(30,58,95,0.3);
+  border-top-color: rgba(30,58,95,0.3);
+}
+
+.card-item {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(30,58,95,0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-item:last-child { border-bottom: none; }
+
+.item-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #37221F;
+  line-height: 1.3;
+}
+
+.item-sub {
+  font-size: 11px;
+  color: rgba(55,34,31,0.45);
+  line-height: 1.4;
+}
+
+.card.dashed .item-title { color: rgba(55,34,31,0.5); }
+.card.dashed .item-sub   { color: rgba(55,34,31,0.3); }
+
+/* ── Tags ── */
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.tag {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+}
+.tag-st  { background: #DBEAFE; color: #1E4D8C; }
+.tag-bm  { background: #F0D9FF; color: #6B21A8; }
+.tag-wb  { background: #D8EDDA; color: #2E7D32; }
+.tag-all { background: #F1F5F9; color: #475569; }
+.tag-cp  { background: #FEF3C7; color: #92400E; }
+.tag-auto { background: #ECFDF5; color: #065F46; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Share NZ — Implementation Timeline</h1>
+
+<div class="track">
+
+  <!-- ── STAGE 1 ── -->
+  <div class="stage">
+    <div class="stage-header">
+      <span class="stage-week">Weeks 1–2</span>
+      <div class="stage-circle">1</div>
+      <div class="stage-title">Prep &amp; build</div>
+      <div class="stage-sub">Charlotte — off-site</div>
+    </div>
+    <div class="card">
+      <div class="card-item">
+        <div class="item-title">Coordinate with Dave at SBIT</div>
+        <div class="item-sub">Confirm Datto / Starlight Documents integration options</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Confirm Marloo API capability</div>
+        <div class="item-sub">Establish how the auto-route is triggered</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Build Automation 1 — auto-route</div>
+        <div class="item-sub">Marloo PDF → Datto via Zapier on recording stop</div>
+        <div class="tags"><span class="tag tag-auto">Automation</span><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Build Automation 2 — OCR extract</div>
+        <div class="item-sub">reMarkable annotations → typed checklist for Barbara</div>
+        <div class="tags"><span class="tag tag-auto">Automation</span><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Set up Marloo round table template</div>
+        <div class="item-sub">Actions, owner, due date fields</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Build audio digest</div>
+        <div class="item-sub">File note → spoken summary for Steve</div>
+        <div class="tags"><span class="tag tag-auto">Automation</span><span class="tag tag-st">Steve</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Set up Trello task board</div>
+        <div class="item-sub">Board structure ready for implementation session</div>
+        <div class="tags"><span class="tag tag-auto">Automation</span><span class="tag tag-all">All team</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Full end-to-end test</div>
+        <div class="item-sub">Live Marloo recording — all automations verified before session is booked</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── STAGE 2 ── -->
+  <div class="stage">
+    <div class="stage-header">
+      <span class="stage-week">Week 3</span>
+      <div class="stage-circle">2</div>
+      <div class="stage-title">On-site session</div>
+      <div class="stage-sub">One morning — whole team</div>
+    </div>
+    <div class="card">
+      <div class="card-item">
+        <div class="item-title">Go live — all automations</div>
+        <div class="item-sub">Live test in the room — file note routes, OCR fires, audio digest plays</div>
+        <div class="tags"><span class="tag tag-all">All team</span><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Walk through Marloo template</div>
+        <div class="item-sub">Agree final round table fields with the team</div>
+        <div class="tags"><span class="tag tag-all">All team</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Set up Trello on all devices</div>
+        <div class="item-sub">Everyone confirms they can see and update the board</div>
+        <div class="tags"><span class="tag tag-all">All team</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Book round tables</div>
+        <div class="item-sub">Mon + Thu 9:30am — recurring in all three diaries before anyone leaves</div>
+        <div class="tags"><span class="tag tag-st">Steve</span><span class="tag tag-bm">Barbara</span><span class="tag tag-wb">Will</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Hand over reference guide</div>
+        <div class="item-sub">One page per automation — what it does, how it runs, who to contact</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── STAGE 3 ── -->
+  <div class="stage">
+    <div class="stage-header">
+      <span class="stage-week">Week 4</span>
+      <div class="stage-circle">3</div>
+      <div class="stage-title">Follow-up</div>
+      <div class="stage-sub">Call or short visit</div>
+    </div>
+    <div class="card">
+      <div class="card-item">
+        <div class="item-title">Automations running correctly?</div>
+        <div class="item-sub">File note routed, OCR readable, audio digest arriving</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Round tables happening?</div>
+        <div class="item-sub">Both Mon and Thu meetings in the diary and attended</div>
+        <div class="tags"><span class="tag tag-all">All team</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Any adjustments needed?</div>
+        <div class="item-sub">Fine-tune templates, timing, or delivery format on the spot</div>
+        <div class="tags"><span class="tag tag-cp">Charlotte</span></div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Team confident?</div>
+        <div class="item-sub">Confirm everyone knows how to use the new workflow independently</div>
+        <div class="tags"><span class="tag tag-all">All team</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── STAGE 4 ── -->
+  <div class="stage">
+    <div class="stage-header">
+      <span class="stage-week">Ongoing</span>
+      <div class="stage-circle dashed">4</div>
+      <div class="stage-title">As required</div>
+      <div class="stage-sub">On request</div>
+    </div>
+    <div class="card dashed">
+      <div class="card-item">
+        <div class="item-title">Paraplanner onboarding</div>
+        <div class="item-sub">If the role proceeds — onboarding workflow and documentation</div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">CRM changes</div>
+        <div class="item-sub">If Xplan migration proceeds — update automation architecture</div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Automation maintenance</div>
+        <div class="item-sub">Keep things running as tools evolve</div>
+      </div>
+      <div class="card-item">
+        <div class="item-title">Any other support needed</div>
+        <div class="item-sub">Available on request</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
