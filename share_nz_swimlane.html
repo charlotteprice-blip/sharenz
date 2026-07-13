@@ -72,7 +72,7 @@ h1 {
 
   <div class="diagram">
     <h1>Share NZ — Proposed Workflow</h1>
-    <div style="border:1.5px solid #1E3A5F;border-radius:8px;overflow:hidden;opacity-border:0.6;">
+    <div style="border:1.5px solid #1E3A5F;border-radius:8px;overflow:hidden;">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1310" width="100%" style="display:block;font-family:'Fira Sans',sans-serif;">
     <defs>
       <!-- Arrowhead markers -->
@@ -263,8 +263,6 @@ h1 {
     <!-- ════════════════════════════════════════
          ROW 8 — BM + WB actions  cy=800
          ════════════════════════════════════════ -->
-    <!-- ST → BM horizontal connector -->
-
 
     <rect x="270" y="764" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
     <text x="375" y="786" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">BM actions</text>
@@ -281,11 +279,10 @@ h1 {
     <text x="875" y="585" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 3 — task board</text>
     <text x="875" y="601" text-anchor="middle" font-size="10" fill="#065F46">Trello · Visible to all · Owner · Due date</text>
 
-
     <!-- ════════════════════════════════════════
-         DECISION DIAMOND  cy=930
+         DECISION  cy=930
          ════════════════════════════════════════ -->
-    <!-- Arrows from BM and WB down, then L-bend to diamond sides -->
+    <!-- Arrows from BM and WB down, then L-bend to decision box sides -->
     <path d="M375 830 L375 930 L420 930" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
     <path d="M625 830 L625 930 L580 930" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
 
@@ -294,11 +291,11 @@ h1 {
     <text x="500" y="926" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Follow-up?</text>
     <text x="500" y="943" text-anchor="middle" font-size="11" fill="#94A3B8">Book next meeting</text>
 
-    <!-- YES — left from diamond to ST column, then down -->
+    <!-- YES — down from decision box, left to ST column -->
     <path d="M500 954 L500 976 L125 976 L125 998" stroke="#93C5FD" stroke-width="2" fill="none" marker-end="url(#arr-st)"/>
     <text x="290" y="990" text-anchor="middle" font-size="12" font-weight="600" fill="#93C5FD">Yes</text>
 
-    <!-- NO — right from diamond to Tools column, then down -->
+    <!-- NO — down from decision box, right to Tools column -->
     <path d="M500 954 L500 976 L875 976 L875 998" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
     <text x="720" y="990" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">No</text>
 
@@ -314,7 +311,7 @@ h1 {
     <text x="875" y="1037" text-anchor="middle" font-size="11" fill="#475569">Tracked + completed</text>
 
     <!-- Outer border rect -->
-    <rect x="0" y="0" width="1000" height="1310" rx="0" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="0" y="0" width="1000" height="1310" rx="0" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
     </svg>
     </div>
   </div>
@@ -365,9 +362,7 @@ h1 {
       <svg width="22" height="12" style="flex-shrink:0;">
         <line x1="0" y1="6" x2="16" y2="6" stroke="#93C5FD" stroke-width="2"/>
         <path d="M12 2 L20 6 L12 10" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Outer border rect -->
-    <rect x="0" y="0" width="1000" height="1310" rx="0" fill="none" stroke="#1E3A5F" stroke-width="1"/>
-    </svg>
+      </svg>
       Flow / action
     </div>
   </div>
