@@ -50,7 +50,6 @@ body {
 }
 .ls { width: 14px; height: 14px; border-radius: 3px; border: 1.5px solid; flex-shrink: 0; }
 .ls-round { border-radius: 14px; }
-
 .ls-dash {
   width: 22px; height: 0;
   border-top: 2px dashed #94A3B8;
@@ -69,11 +68,10 @@ h1 {
 </head>
 <body>
 <div class="outer">
-
   <div class="diagram">
     <h1>Share NZ — Proposed Workflow</h1>
     <div style="border:1.5px solid #1E3A5F;border-radius:8px;overflow:hidden;">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1310" width="100%" style="display:block;font-family:'Fira Sans',sans-serif;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1358" width="100%" style="display:block;font-family:'Fira Sans',sans-serif;">
     <defs>
       <!-- Arrowhead markers -->
       <marker id="arr-st" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -88,24 +86,21 @@ h1 {
       <marker id="arr-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
         <path d="M1 1 L9 5 L1 9" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
       </marker>
-      <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-        <path d="M1 1 L9 5 L1 9" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </marker>
       <marker id="arr-grn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
         <path d="M1 1 L9 5 L1 9" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
       </marker>
     </defs>
 
     <!-- ── Lane backgrounds ── -->
-    <rect x="0"   y="0" width="250" height="1310" fill="#EFF6FF"/>
-    <rect x="250" y="0" width="250" height="1310" fill="#FAF0FF"/>
-    <rect x="500" y="0" width="250" height="1310" fill="#F1F8F2"/>
-    <rect x="750" y="0" width="250" height="1310" fill="#F8FAFC"/>
+    <rect x="0"   y="0" width="250" height="1358" fill="#EFF6FF"/>
+    <rect x="250" y="0" width="250" height="1358" fill="#FAF0FF"/>
+    <rect x="500" y="0" width="250" height="1358" fill="#F1F8F2"/>
+    <rect x="750" y="0" width="250" height="1358" fill="#F8FAFC"/>
 
     <!-- Lane dividers -->
-    <line x1="250"  y1="0" x2="250"  y2="1310" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
-    <line x1="500"  y1="0" x2="500"  y2="1310" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
-    <line x1="750"  y1="0" x2="750"  y2="1310" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
+    <line x1="250" y1="0" x2="250" y2="1358" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
+    <line x1="500" y1="0" x2="500" y2="1358" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
+    <line x1="750" y1="0" x2="750" y2="1358" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
 
     <!-- ── Headers ── -->
     <rect x="0"   y="0" width="250" height="44" fill="#DBEAFE"/>
@@ -113,205 +108,208 @@ h1 {
     <rect x="500" y="0" width="250" height="44" fill="#D8EDDA"/>
     <rect x="750" y="0" width="250" height="44" fill="#F1F5F9"/>
     <line x1="0" y1="44" x2="1000" y2="44" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
-
     <text x="125" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#1E4D8C">ST — Adviser</text>
     <text x="375" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#6B21A8">BM — Admin</text>
     <text x="625" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#2E7D32">WB — Junior Adviser</text>
     <text x="875" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">Tools</text>
 
     <!-- ════════════════════════════════════════
-         ROW 1 — Client meeting  cy=96
+         ROW 1 — Client meeting   y 66–118
          ════════════════════════════════════════ -->
     <rect x="20" y="66" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="125" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Client meeting</text>
+    <text x="125" y="88"  text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Client meeting</text>
     <text x="125" y="106" text-anchor="middle" font-size="11" fill="#1E4D8C">Initial · 40–45 min</text>
 
-    <!-- Marloo tool (right-aligned row) -->
     <rect x="770" y="66" width="210" height="52" rx="6" fill="#CCFBF1" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="88" text-anchor="middle" font-size="13" font-weight="600" fill="#0F766E">Marloo</text>
+    <text x="875" y="88"  text-anchor="middle" font-size="13" font-weight="600" fill="#0F766E">Marloo</text>
     <text x="875" y="106" text-anchor="middle" font-size="11" fill="#0F766E">Records automatically</text>
 
-    <!-- Dashed data flow — terminates before box edges -->
     <line x1="230" y1="92" x2="770" y2="92" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
 
-    <!-- Arrow ST down -->
-    <line x1="125" y1="118" x2="125" y2="154" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
+    <line x1="125" y1="118" x2="125" y2="158" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
+    <line x1="875" y1="118" x2="875" y2="158" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 2 — ST annotates reMarkable  cy=170
+         ROW 2 — the two documents originate   y 158–224
+         LEFT column = reMarkable stream · RIGHT column = Marloo stream
          ════════════════════════════════════════ -->
-    <rect x="20" y="154" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="125" y="176" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Annotates on reMarkable</text>
-    <text x="125" y="193" text-anchor="middle" font-size="11" fill="#1E4D8C">Urgency flags + priority actions</text>
+    <rect x="20" y="158" width="210" height="66" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="125" y="180" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Writes his own notes</text>
+    <text x="125" y="197" text-anchor="middle" font-size="11" fill="#1E4D8C">On reMarkable, during the meeting</text>
+    <text x="125" y="213" text-anchor="middle" font-size="11" fill="#1E4D8C">Titles the page with the client name</text>
 
-    <!-- reMarkable tool -->
-    <rect x="770" y="154" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="176" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">reMarkable</text>
-    <text x="875" y="193" text-anchor="middle" font-size="11" fill="#1E4D8C">ST reviews + annotates PDF</text>
+    <rect x="770" y="158" width="210" height="66" rx="6" fill="#CCFBF1" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="180" text-anchor="middle" font-size="13" font-weight="600" fill="#0F766E">Marloo file note ready</text>
+    <text x="875" y="197" text-anchor="middle" font-size="11" fill="#0F766E">Generated automatically</text>
+    <text x="875" y="213" text-anchor="middle" font-size="11" fill="#0F766E">Emailed to ST's Outlook</text>
 
-    <!-- Data line -->
-    <line x1="230" y1="180" x2="770" y2="180" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
-
-    <!-- Arrow ST down -->
-    <line x1="125" y1="206" x2="125" y2="242" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
+    <line x1="125" y1="224" x2="125" y2="264" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
+    <line x1="875" y1="224" x2="875" y2="264" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 3 — Automation sequence  cy=278
-         File transfer → OCR → BM notified
+         ROW 3 — how each document enters   y 264–330
          ════════════════════════════════════════ -->
+    <rect x="20" y="264" width="210" height="66" rx="6" fill="#FFFBEB" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="125" y="286" text-anchor="middle" font-size="13" font-weight="600" fill="#92400E">Sends the notes by email</text>
+    <text x="125" y="303" text-anchor="middle" font-size="11" fill="#92400E">Two taps from the device</text>
+    <text x="125" y="319" text-anchor="middle" font-size="11" fill="#92400E">The one remaining manual step</text>
 
-    <!-- Amber context box in ST lane: manual trigger point -->
-    <rect x="20" y="242" width="210" height="52" rx="6" fill="#FFFBEB" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="125" y="264" text-anchor="middle" font-size="13" font-weight="600" fill="#92400E">Meeting complete</text>
-    <text x="125" y="281" text-anchor="middle" font-size="11" fill="#92400E">Triggers automation sequence</text>
+    <rect x="770" y="264" width="210" height="66" rx="6" fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="286" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Outlook</text>
+    <text x="875" y="303" text-anchor="middle" font-size="11" fill="#475569">File note sits in ST's inbox</text>
+    <text x="875" y="319" text-anchor="middle" font-size="11" fill="#475569">Collected from there · no action</text>
 
-    <!-- Auto 1 badge: Marloo → Datto -->
-    <rect x="264" y="248" width="218" height="40" rx="20" fill="#ECFDF5" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="373" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 1 — auto-route</text>
-    <text x="373" y="280" text-anchor="middle" font-size="10" fill="#065F46">Marloo PDF → Datto / Starlight</text>
-
-    <!-- Arrow ST → Auto 1 -->
-    <line x1="230" y1="268" x2="264" y2="268" stroke="#059669" stroke-width="2" marker-end="url(#arr-grn)"/>
-
-    <!-- Arrow Auto 1 → Auto 2 (sequential, down within BM lane) -->
-    <line x1="373" y1="288" x2="373" y2="302" stroke="#059669" stroke-width="2" marker-end="url(#arr-grn)"/>
-
-    <!-- Auto 2 badge: OCR extract -->
-    <rect x="264" y="302" width="218" height="40" rx="20" fill="#FEFCE8" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="373" y="319" text-anchor="middle" font-size="12" font-weight="700" fill="#713F12">Automation 2 — OCR extract</text>
-    <text x="373" y="334" text-anchor="middle" font-size="10" fill="#713F12">reMarkable notes → typed checklist</text>
-
-    <!-- Datto tool beside automation sequence -->
-    <rect x="770" y="248" width="210" height="94" rx="6" fill="#FEF3C7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="272" text-anchor="middle" font-size="13" font-weight="600" fill="#92400E">Datto / Starlight</text>
-    <text x="875" y="289" text-anchor="middle" font-size="11" fill="#92400E">Dedicated Marloo folder</text>
-    <text x="875" y="306" text-anchor="middle" font-size="11" fill="#92400E">File note + checklist arrive</text>
-    <text x="875" y="323" text-anchor="middle" font-size="11" fill="#92400E">BM notified</text>
-
-    <!-- Data line from Auto 2 right edge → Datto -->
-    <line x1="482" y1="322" x2="770" y2="322" stroke="#FDE047" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/>
-
-    <!-- Cross-lane connector: automation output → BM receives (routed below row 3) -->
-    <line x1="373" y1="342" x2="373" y2="372" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <line x1="125" y1="330" x2="125" y2="354" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
+    <line x1="875" y1="330" x2="875" y2="354" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 4 — BM receives  cy=398
+         SPANNING NOTE — the two streams   y 354–394
          ════════════════════════════════════════ -->
-    <rect x="270" y="372" width="210" height="52" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="375" y="394" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">Receives file note</text>
-    <text x="375" y="411" text-anchor="middle" font-size="11" fill="#6B21A8">Same day — no delay</text>
+    <rect x="20" y="354" width="960" height="40" rx="6" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="500" y="379" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Two independent streams. Either document can arrive first, and each starts its own chain.</text>
 
-    <!-- Xplan tool -->
-    <rect x="770" y="372" width="210" height="52" rx="6" fill="#F3E8FF" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="394" text-anchor="middle" font-size="13" font-weight="600" fill="#581C87">Xplan</text>
-    <text x="875" y="411" text-anchor="middle" font-size="11" fill="#581C87">Client profile filed</text>
-
-    <!-- Data line BM box → Xplan: starts after BM box right, ends before Xplan left -->
-    <line x1="480" y1="398" x2="770" y2="398" stroke="#DDD6FE" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
-
-    <!-- Arrow BM down -->
-    <line x1="375" y1="424" x2="375" y2="444" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <path d="M125 394 L125 440 L264 440" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arr-grn)"/>
+    <line x1="875" y1="394" x2="875" y2="418" stroke="#059669" stroke-width="2" marker-end="url(#arr-grn)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 5 — BM drafts  cy=472
+         ROW 4 — the two automations, side by side   y 418–462
          ════════════════════════════════════════ -->
-    <rect x="270" y="444" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="375" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">Drafts client email</text>
-    <text x="375" y="483" text-anchor="middle" font-size="11" fill="#6B21A8">Into ST drafts — Outlook</text>
-    <text x="375" y="499" text-anchor="middle" font-size="11" fill="#6B21A8">Delegates team actions</text>
+    <rect x="264" y="418" width="218" height="44" rx="22" fill="#ECFDF5" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="373" y="437" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 2 — reMarkable</text>
+    <text x="373" y="453" text-anchor="middle" font-size="10" fill="#065F46">OCR → checklist · audio · filed</text>
 
-    <!-- Marloo email draft tool -->
-    <rect x="770" y="444" width="210" height="66" rx="6" fill="#CCFBF1" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="466" text-anchor="middle" font-size="13" font-weight="600" fill="#0F766E">Marloo email draft</text>
-    <text x="875" y="483" text-anchor="middle" font-size="11" fill="#0F766E">Template ready for ST</text>
-    <text x="875" y="499" text-anchor="middle" font-size="11" fill="#0F766E">In Outlook drafts folder</text>
-
-    <!-- Data line: starts after BM box, ends before tool box -->
-    <line x1="480" y1="474" x2="770" y2="474" stroke="#5DCAA5" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
-
-    <!-- Arrow BM down to round table -->
-    <line x1="375" y1="510" x2="375" y2="546" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
+    <rect x="766" y="418" width="218" height="44" rx="22" fill="#ECFDF5" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="437" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 1 — Marloo</text>
+    <text x="875" y="453" text-anchor="middle" font-size="10" fill="#065F46">File note → Datto · BM notified</text>
 
     <!-- ════════════════════════════════════════
-         ROW 6 — Round table  y=546
+         ROW 5 — Datto   y 490–590
          ════════════════════════════════════════ -->
-    <rect x="20" y="546" width="710" height="84" rx="8" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="375" y="570" text-anchor="middle" font-size="15" font-weight="700" fill="#1E293B">Round table — Mon &amp; Thu 9:30am</text>
-    <text x="375" y="591" text-anchor="middle" font-size="11" fill="#475569">All read notes first · Expectations + responsibilities · Timeline per task · Target 20 min</text>
-    <text x="375" y="609" text-anchor="middle" font-size="11" fill="#475569">ST — audio digest · BM + WB — written summary · Non-negotiable standing meeting</text>
+    <line x1="875" y1="462" x2="875" y2="490" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
-    <!-- Task board connector from round table right edge -->
-    <line x1="730" y1="588" x2="760" y2="588" stroke="#059669" stroke-width="2" marker-end="url(#arr-grn)"/>
+    <rect x="770" y="490" width="210" height="100" rx="6" fill="#FEF3C7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="516" text-anchor="middle" font-size="13" font-weight="600" fill="#92400E">Datto / Starlight</text>
+    <text x="875" y="536" text-anchor="middle" font-size="11" fill="#92400E">Marloo File Notes folder</text>
+    <text x="875" y="553" text-anchor="middle" font-size="11" fill="#92400E">reMarkable Notes folder</text>
+    <text x="875" y="570" text-anchor="middle" font-size="11" fill="#92400E">Whole team has access</text>
 
-    <!-- Arrows out of round table bottom -->
-    <line x1="125" y1="630" x2="125" y2="666" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
-    <line x1="625" y1="630" x2="625" y2="762" stroke="#81C784" stroke-width="2" marker-end="url(#arr-wb)"/>
+    <!-- Automation 2 files its PDF into Datto -->
+    <line x1="482" y1="540" x2="770" y2="540" stroke="#FDE047" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/>
+
+    <!-- Outputs to people -->
+    <path d="M310 462 L310 596 L125 596 L125 630" stroke="#93C5FD" stroke-width="2" fill="none" marker-end="url(#arr-st)"/>
+    <line x1="373" y1="462" x2="373" y2="630" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <path d="M875 590 L875 610 L430 610 L430 630" stroke="#D8B4FE" stroke-width="2" fill="none" marker-end="url(#arr-bm)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 7 — ST sends  cy=692
+         ROW 6 — what each person receives   y 630–696
          ════════════════════════════════════════ -->
-    <rect x="20" y="666" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="125" y="688" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Reviews + sends email</text>
-    <text x="125" y="705" text-anchor="middle" font-size="11" fill="#1E4D8C">Within 24–48 hours</text>
+    <rect x="20" y="630" width="210" height="66" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="125" y="652" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Receives audio digest</text>
+    <text x="125" y="669" text-anchor="middle" font-size="11" fill="#1E4D8C">Read from his own notes</text>
+    <text x="125" y="685" text-anchor="middle" font-size="11" fill="#1E4D8C">Listens before the round table</text>
 
-    <!-- Arrow ST down -->
-    <path d="M125 718 L125 797 L270 797" stroke="#D8B4FE" stroke-width="2" fill="none" marker-end="url(#arr-bm)"/>
+    <rect x="270" y="630" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="375" y="652" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">File note + checklist</text>
+    <text x="375" y="669" text-anchor="middle" font-size="11" fill="#6B21A8">Same day · no delay</text>
+    <text x="375" y="685" text-anchor="middle" font-size="11" fill="#6B21A8">Client named in the subject</text>
 
-    <!-- BM arrow continues from round table to BM actions -->
-    <line x1="375" y1="630" x2="375" y2="762" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <rect x="770" y="630" width="210" height="66" rx="6" fill="#F3E8FF" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="652" text-anchor="middle" font-size="13" font-weight="600" fill="#581C87">Xplan</text>
+    <text x="875" y="669" text-anchor="middle" font-size="11" fill="#581C87">BM files the client profile</text>
+    <text x="875" y="685" text-anchor="middle" font-size="11" fill="#581C87">Manual · not automated</text>
+
+    <line x1="480" y1="663" x2="770" y2="663" stroke="#DDD6FE" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
+
+    <line x1="375" y1="696" x2="375" y2="730" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <line x1="125" y1="696" x2="125" y2="830" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 8 — BM + WB actions  cy=800
+         ROW 7 — BM drafts   y 730–796
          ════════════════════════════════════════ -->
+    <rect x="270" y="730" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="375" y="752" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">Drafts client email</text>
+    <text x="375" y="769" text-anchor="middle" font-size="11" fill="#6B21A8">Into ST drafts — Outlook</text>
+    <text x="375" y="785" text-anchor="middle" font-size="11" fill="#6B21A8">Delegates team actions</text>
 
-    <rect x="270" y="764" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="375" y="786" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">BM actions</text>
-    <text x="375" y="803" text-anchor="middle" font-size="11" fill="#6B21A8">Alterations · Cancellations</text>
-    <text x="375" y="819" text-anchor="middle" font-size="11" fill="#6B21A8">Client comms</text>
+    <rect x="770" y="730" width="210" height="66" rx="6" fill="#CCFBF1" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="752" text-anchor="middle" font-size="13" font-weight="600" fill="#0F766E">Marloo email draft</text>
+    <text x="875" y="769" text-anchor="middle" font-size="11" fill="#0F766E">Template ready for ST</text>
+    <text x="875" y="785" text-anchor="middle" font-size="11" fill="#0F766E">In Outlook drafts folder</text>
 
-    <rect x="520" y="764" width="210" height="66" rx="6" fill="#D8EDDA" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="625" y="786" text-anchor="middle" font-size="13" font-weight="600" fill="#2E7D32">WB actions</text>
-    <text x="625" y="803" text-anchor="middle" font-size="11" fill="#2E7D32">Quotes</text>
-    <text x="625" y="819" text-anchor="middle" font-size="11" fill="#2E7D32">Technical calculations</text>
+    <line x1="480" y1="763" x2="770" y2="763" stroke="#5DCAA5" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5"/>
 
-    <!-- Task tracker badge in Tools lane -->
-    <rect x="760" y="566" width="230" height="44" rx="22" fill="#ECFDF5" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="585" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 3 — task board</text>
-    <text x="875" y="601" text-anchor="middle" font-size="10" fill="#065F46">Trello · Visible to all · Owner · Due date</text>
+    <line x1="375" y1="796" x2="375" y2="830" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr-grey)"/>
 
     <!-- ════════════════════════════════════════
-         DECISION  cy=930
+         ROW 8 — Round table   y 830–914
          ════════════════════════════════════════ -->
-    <!-- Arrows from BM and WB down, then L-bend to decision box sides -->
-    <path d="M375 830 L375 930 L420 930" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
-    <path d="M625 830 L625 930 L580 930" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
+    <rect x="20" y="830" width="710" height="84" rx="8" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="375" y="854" text-anchor="middle" font-size="15" font-weight="700" fill="#1E293B">Round table — Mon &amp; Thu 9:30am</text>
+    <text x="375" y="875" text-anchor="middle" font-size="11" fill="#475569">All read notes first · Expectations + responsibilities · Timeline per task · Target 20 min</text>
+    <text x="375" y="893" text-anchor="middle" font-size="11" fill="#475569">ST — audio digest · BM + WB — written checklist · Non-negotiable standing meeting</text>
 
-    <!-- Decision box -->
-    <rect x="420" y="906" width="160" height="48" rx="6" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="500" y="926" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Follow-up?</text>
-    <text x="500" y="943" text-anchor="middle" font-size="11" fill="#94A3B8">Book next meeting</text>
+    <line x1="730" y1="874" x2="760" y2="874" stroke="#059669" stroke-width="2" marker-end="url(#arr-grn)"/>
 
-    <!-- YES — down from decision box, left to ST column -->
-    <path d="M500 954 L500 976 L125 976 L125 998" stroke="#93C5FD" stroke-width="2" fill="none" marker-end="url(#arr-st)"/>
-    <text x="290" y="990" text-anchor="middle" font-size="12" font-weight="600" fill="#93C5FD">Yes</text>
+    <rect x="760" y="852" width="230" height="44" rx="22" fill="#ECFDF5" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="871" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Automation 3 — task board</text>
+    <text x="875" y="887" text-anchor="middle" font-size="10" fill="#065F46">Trello · Visible to all · Owner · Due date</text>
 
-    <!-- NO — down from decision box, right to Tools column -->
-    <path d="M500 954 L500 976 L875 976 L875 998" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
-    <text x="720" y="990" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">No</text>
+    <line x1="125" y1="914" x2="125" y2="950" stroke="#93C5FD" stroke-width="2" marker-end="url(#arr-st)"/>
+    <line x1="375" y1="914" x2="375" y2="1040" stroke="#D8B4FE" stroke-width="2" marker-end="url(#arr-bm)"/>
+    <line x1="625" y1="914" x2="625" y2="1040" stroke="#81C784" stroke-width="2" marker-end="url(#arr-wb)"/>
 
     <!-- ════════════════════════════════════════
-         ROW 9 — Outcomes  y=998
+         ROW 9 — ST sends   y 950–1002
          ════════════════════════════════════════ -->
-    <rect x="20" y="998" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="125" y="1020" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Client follow-up meeting</text>
-    <text x="125" y="1037" text-anchor="middle" font-size="11" fill="#1E4D8C">1–2 weeks later</text>
+    <rect x="20" y="950" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="125" y="972" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Reviews + sends email</text>
+    <text x="125" y="989" text-anchor="middle" font-size="11" fill="#1E4D8C">Within 24–48 hours</text>
 
-    <rect x="770" y="998" width="210" height="52" rx="6" fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="875" y="1020" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Team deadline</text>
-    <text x="875" y="1037" text-anchor="middle" font-size="11" fill="#475569">Tracked + completed</text>
+    <path d="M125 1002 L125 1073 L270 1073" stroke="#D8B4FE" stroke-width="2" fill="none" marker-end="url(#arr-bm)"/>
 
-    <!-- Outer border rect -->
-    <rect x="0" y="0" width="1000" height="1310" rx="0" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
+    <!-- ════════════════════════════════════════
+         ROW 10 — BM + WB actions   y 1040–1106
+         ════════════════════════════════════════ -->
+    <rect x="270" y="1040" width="210" height="66" rx="6" fill="#F0D9FF" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="375" y="1062" text-anchor="middle" font-size="13" font-weight="600" fill="#6B21A8">BM actions</text>
+    <text x="375" y="1079" text-anchor="middle" font-size="11" fill="#6B21A8">Alterations · Cancellations</text>
+    <text x="375" y="1095" text-anchor="middle" font-size="11" fill="#6B21A8">Client comms</text>
+
+    <rect x="520" y="1040" width="210" height="66" rx="6" fill="#D8EDDA" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="625" y="1062" text-anchor="middle" font-size="13" font-weight="600" fill="#2E7D32">WB actions</text>
+    <text x="625" y="1079" text-anchor="middle" font-size="11" fill="#2E7D32">Quotes</text>
+    <text x="625" y="1095" text-anchor="middle" font-size="11" fill="#2E7D32">Technical calculations</text>
+
+    <!-- ════════════════════════════════════════
+         DECISION   y 1170–1218
+         ════════════════════════════════════════ -->
+    <path d="M375 1106 L375 1194 L420 1194" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
+    <path d="M625 1106 L625 1194 L580 1194" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
+
+    <rect x="420" y="1170" width="160" height="48" rx="6" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="500" y="1190" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Follow-up?</text>
+    <text x="500" y="1207" text-anchor="middle" font-size="11" fill="#94A3B8">Book next meeting</text>
+
+    <path d="M500 1218 L500 1242 L125 1242 L125 1266" stroke="#93C5FD" stroke-width="2" fill="none" marker-end="url(#arr-st)"/>
+    <text x="290" y="1256" text-anchor="middle" font-size="12" font-weight="600" fill="#93C5FD">Yes</text>
+
+    <path d="M500 1218 L500 1242 L875 1242 L875 1266" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr-grey)"/>
+    <text x="720" y="1256" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">No</text>
+
+    <!-- ════════════════════════════════════════
+         ROW 11 — Outcomes   y 1266–1318
+         ════════════════════════════════════════ -->
+    <rect x="20" y="1266" width="210" height="52" rx="6" fill="#DBEAFE" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="125" y="1288" text-anchor="middle" font-size="13" font-weight="600" fill="#1E4D8C">Client follow-up meeting</text>
+    <text x="125" y="1305" text-anchor="middle" font-size="11" fill="#1E4D8C">1–2 weeks later</text>
+
+    <rect x="770" y="1266" width="210" height="52" rx="6" fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="875" y="1288" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Team deadline</text>
+    <text x="875" y="1305" text-anchor="middle" font-size="11" fill="#475569">Tracked + completed</text>
+
+    <!-- Outer border -->
+    <rect x="0" y="0" width="1000" height="1358" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.15"/>
     </svg>
     </div>
   </div>
@@ -319,7 +317,6 @@ h1 {
   <!-- ── LEGEND PANEL ── -->
   <div class="legend-panel">
     <h3>Key</h3>
-
     <div class="legend-item">
       <div class="ls" style="background:#DBEAFE;border-color:#93C5FD;"></div>
       ST — Adviser
@@ -332,12 +329,10 @@ h1 {
       <div class="ls" style="background:#D8EDDA;border-color:#81C784;"></div>
       WB — Junior Adviser
     </div>
-
     <div style="height:1px;background:#E8DDD8;margin:10px 0;"></div>
-
     <div class="legend-item">
       <div class="ls" style="background:#FFFBEB;border-color:#FCD34D;"></div>
-      Current manual step
+      Remaining manual step
     </div>
     <div class="legend-item">
       <div class="ls ls-round" style="background:#ECFDF5;border-color:#34D399;"></div>
@@ -351,9 +346,7 @@ h1 {
       <div class="ls" style="background:#F8FAFC;border-color:#1E3A5F;"></div>
       Decision
     </div>
-
     <div style="height:1px;background:#E8DDD8;margin:10px 0;"></div>
-
     <div class="legend-item">
       <div class="ls-dash"></div>
       Data flow
@@ -366,7 +359,6 @@ h1 {
       Flow / action
     </div>
   </div>
-
 </div>
 </body>
 </html>
